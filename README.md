@@ -7,7 +7,7 @@
 | **Sector** | Informal labour and home services (marketplace technology) |
 | **Platform** | Mobile-first web app, installable as a PWA |
 | **Current stage** | Landing page with waitlist form built; product in planning |
-| **Team size** | 4 |
+| **Team size** | 20 |
 
 ---
 
